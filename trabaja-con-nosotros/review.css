@@ -1,0 +1,21 @@
+/* Recruitment content and accessibility review. */
+[hidden]{display:none!important}
+.thanks-panel h2{font-size:clamp(36px,5vw,64px);overflow-wrap:break-word}
+.upload input[type=file]{position:absolute;width:1px;height:1px;min-height:0;padding:0;clip-path:inset(50%);overflow:hidden}.upload:focus-within{outline:3px solid var(--teal);outline-offset:4px}#choose-photo{display:block;margin:8px auto 12px;min-height:44px;padding:10px 14px;border:1px solid #9cb3ae;border-radius:8px;color:var(--teal);background:#fff;font-size:14px;cursor:pointer}
+.header-actions{display:flex;align-items:center;gap:20px}#language-toggle{min-width:46px;min-height:44px;border:1px solid #aac6c2;border-radius:24px;background:transparent;color:var(--teal);font-size:13px;font-weight:700;cursor:pointer}#language-toggle:hover{background:#e0eeea}.recruitment-intro .button{gap:16px}.header{flex-wrap:wrap}@media(max-width:600px){.header-actions{gap:12px}.header-actions .header-link{font-size:12px}.header{gap:8px;padding:14px 18px}.brand{font-size:17px}.brand small{letter-spacing:1px}#language-toggle{min-width:44px}}@media(max-width:359px){.header-actions{justify-content:space-between;width:100%}.header{gap:2px}.recruitment-intro h1{font-size:39px}}
+.hero-reviewed{max-width:1160px;margin:28px auto 0;display:grid;grid-template-columns:1.2fr 1fr;background:var(--teal);color:#fff;overflow:hidden;border-radius:16px}
+.hero-reviewed>img{grid-column:2;grid-row:1;width:100%;height:100%;max-height:610px;object-fit:cover}
+.recruitment-intro{grid-column:1;grid-row:1;padding:64px 48px;align-self:center}
+.recruitment-intro h1{font-size:clamp(36px,4.5vw,64px);line-height:1.08;letter-spacing:-1.4px;margin-bottom:24px}
+.recruitment-intro em{font-weight:400;color:#f6c7da}
+.recruitment-intro .experience{font-size:16px;color:#deeeea;max-width:370px;margin:20px 0 30px}
+.recruitment-intro .eyebrow{color:#deeeea;line-height:1.6}
+.hero-reviewed :focus-visible{outline-color:#fff}
+.header-link{min-height:44px;display:flex;align-items:center}
+.upload p,.consent{font-size:14px}
+input[type=file]{font-size:14px;min-height:44px}
+.consent{padding:5px 0;min-height:44px}
+.consent input{width:22px;height:22px}
+input:focus-visible{outline-offset:3px}
+@media(max-width:800px){.hero-reviewed{margin:20px 24px 0}.recruitment-intro{padding:34px 24px}.recruitment-intro h1{font-size:40px}}
+@media(max-width:600px){.hero-reviewed{margin:0;border-radius:0;grid-template-columns:1fr}.hero-reviewed>img{grid-column:1;grid-row:2;height:250px;object-position:50% 60%}.recruitment-intro{grid-column:1;grid-row:1;padding:34px 24px}.recruitment-intro h1{font-size:43px}.recruitment-intro .button{width:100%}.recruitment-intro .experience{max-width:none}.header-link{white-space:normal;text-align:right}.brand{min-width:0}.upload{padding:14px 10px}}
